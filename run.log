@@ -1,0 +1,38 @@
+Command: /home/st7/HW4/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  3 13:44 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+[1450000 ns] MATCH:    addr=0x3536  data=000111100
+[1450000 ns] addr=0x3536  data_out=000111100 (0x03c)
+[1550000 ns] MATCH:    addr=0xe77d  data=011100010
+[1550000 ns] addr=0xe77d  data_out=011100010 (0x0e2)
+[1650000 ns] MATCH:    addr=0x440b  data=111011111
+[1650000 ns] addr=0x440b  data_out=111011111 (0x1df)
+[1750000 ns] MATCH:    addr=0xa940  data=111110111
+[1750000 ns] addr=0xa940  data_out=111110111 (0x1f7)
+[1850000 ns] MATCH:    addr=0x79a6  data=000011011
+[1850000 ns] addr=0x79a6  data_out=000011011 (0x01b)
+[1950000 ns] MATCH:    addr=0x9db5  data=011111010
+[1950000 ns] addr=0x9db5  data_out=011111010 (0x0fa)
+[2050000 ns] MATCH:    addr=0x7a4e  data=100010101
+[2050000 ns] addr=0x7a4e  data_out=100010101 (0x115)
+[2150000 ns] MATCH:    addr=0xc17d  data=001110010
+[2150000 ns] addr=0xc17d  data_out=001110010 (0x072)
+[2250000 ns] MATCH:    addr=0x4196  data=100110001
+[2250000 ns] addr=0x4196  data_out=100110001 (0x131)
+[2350000 ns] MATCH:    addr=0x54c4  data=010101010
+[2350000 ns] addr=0x54c4  data_out=010101010 (0x0aa)
+[2350000 ns] Total error count = 0
+TEST PASSED: all 10 transactions verified correctly 
+$finish called from file "./verif/mem_test.sv", line 93.
+$finish at simulation time              2360000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2360000 ps
+CPU Time:      0.360 seconds;       Data structure size:   0.0Mb
+Sun May  3 13:44:44 2026

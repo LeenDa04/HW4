@@ -1,0 +1,13 @@
+simv
+simv.daidir/
+csrc/
+verdiLog/
+*.daidir/
+*.vpd
+*.fsdb
+*.key
+ucli.key
+novas.*
+novas_dump.log
+verdi_config_file
+DVEfiles/
